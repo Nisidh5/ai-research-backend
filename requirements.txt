@@ -1,0 +1,12 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.0
+python-dotenv==1.0.0
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+langchain-experimental==0.0.50
+langsmith==0.0.69
+tavily-python==0.3.0
+
